@@ -26,7 +26,9 @@ git clone https://github.com/DAud-IcI/staej.git
 
 ## Configuration
 
-### If you have a prepared staej distribution
+There are 3 ways to set up staej ordered by quickest to most time consuming. Please pick whichever applies to you!
+
+### A - If you have a prepared staej distribution
 
 You should have a `staej.zip` file that contains a `staej` folder.
 Assuming that you are in the folder containing this zip file.
@@ -36,7 +38,7 @@ mkdir -p ~/.config
 unzip staej.zip -d ~/.config
 ```
 
-### If you have the staej.sqlite database file and the associated JIGSAWS distributions
+### B - If you have the staej.sqlite database file and the associated JIGSAWS distributions
 
 ```bash
 mkdir -p ~/.config/staej/tasks
@@ -47,7 +49,7 @@ cp staej.sqlite ~/.config/staej
 Then copy the AVI files from the JIGSAWS archives to their respective folder in the `~/.config/staej/tasks/[task_name]/video/` structure, for example:
 `~/.config/staej/tasks/Knot_Tying/video/Knot_Tying_B001_capture1.avi`
 
-### If you only have the official JIGSAWS files
+### C - If you only have the official JIGSAWS files
 
 See this command to learn about importing using `enter-staej.py`:
 ```bash
