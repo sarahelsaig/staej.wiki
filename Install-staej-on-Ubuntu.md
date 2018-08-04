@@ -56,6 +56,11 @@ See this command to learn about importing using `enter-staej.py`:
 python3 enter-staej.py --help
 ```
 
+If you want to import all three of the original JIGSAWS archives you can do it like this:
+```bash
+python3 enter-staej.py --db path_to_jigsaws/{Knot_Tying,Needle_Passing,Suturing}*.zip
+``` 
+
 ## Execution
 
 You can launch staej now. If you create a shortcut or launcher script, make sure the working directory is the `staej` folder before launching `main.py`
