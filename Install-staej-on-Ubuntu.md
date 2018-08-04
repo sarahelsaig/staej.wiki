@@ -62,3 +62,6 @@ You can launch staej now. If you create a shortcut or launcher script, make sure
 cd staej
 python3 main.py
 ```
+
+![Screenshot of staej running in uncostumized Bionic Beaver](https://raw.githubusercontent.com/DAud-IcI/staej/master/docs/images/ubuntu_screenshot.jpg)
+_Screenshot of staej running in uncostumized Bionic Beaver_
