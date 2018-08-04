@@ -58,7 +58,7 @@ python3 enter-staej.py --help
 
 If you want to import all three of the original JIGSAWS archives you can do it like this:
 ```bash
-python3 enter-staej.py --db path_to_jigsaws/{Knot_Tying,Needle_Passing,Suturing}*.zip
+python3 enter-staej.py --db path_to_jigsaws/{Knot_Tying,Needle_Passing,Suturing}.zip
 ``` 
 
 ## Execution
