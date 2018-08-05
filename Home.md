@@ -1,4 +1,5 @@
 __staej__ : A Graphical Tool for Parsing and Inspecting the JIGSAWS Dataset
+This page contains the updated version of the original companion document for the application.
 
 # 1. Introduction
 
