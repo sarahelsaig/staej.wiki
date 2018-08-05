@@ -1,9 +1,4 @@
-staej
-=====
-
-A Graphical Tool for Parsing and Inspecting the JIGSAWS Dataset
-
-Dávid El-Saig - O7H8AE
+__staej__ : A Graphical Tool for Parsing and Inspecting the JIGSAWS Dataset
 
 # 1. Introduction
 
