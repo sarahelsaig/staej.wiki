@@ -144,7 +144,7 @@ Figure 6. Class Structure
 
 #### GNotifier
 
-This is has the lowest level of responsibilities. It acts as an event registrar with the purpose to approximate a ViewModel of the MVVM architectural pattern. It inherits from `GObject.Object` so it emits the `notify` event when one of its properties is changed.
+This class has the lowest level of responsibilities. It acts as an event registrar with the purpose to approximate a ViewModel of the MVVM architectural pattern. It inherits from `GObject.Object` so it emits the `notify` event when one of its properties is changed.
 
 When the `register(self, name, handler_or_widget, default_value = None, set_converter = None, get_converter = None)` method is called the instance binds a property (by name) to a widget and guarantees automatic “one way from source” or “two way” updates between the property and the widget. By default it supports widgets that descend from
 
