@@ -246,11 +246,11 @@ Figure 7 . The main screen of staej and the second tab
 6. Some generic information about the video.
 7. Information about the subject (surgeon) and their ratings on this video.
 8. The video is played here and can be controlled with the user interface below.
-9. The play/pause (||) button is used to enable or disable playback.
-10. The slow forward/backward (<, >) buttons skip one frame (1/30 s) and also pause the playback.
-11. The fast forward/backward (<<, >>) buttons skip a whole second but have no effect on whether the video is playing or paused.
-12. The kinematics box shows the current state of all kinematic variables at the moment of the currently displayed frame.
-13. The Gestures panel is a “playlist” style interface where the user can jump to the beginning of a specific gesture within the video. The start and end
+  * The play/pause (||) button is used to enable or disable playback.
+  * The slow forward/backward (<, >) buttons skip one frame (1/30 s) and also pause the playback.
+  * The fast forward/backward (<<, >>) buttons skip a whole second but have no effect on whether the video is playing or paused.
+9. The kinematics box shows the current state of all kinematic variables at the moment of the currently displayed frame.
+10. The Gestures panel is a “playlist” style interface where the user can jump to the beginning of a specific gesture within the video. The start and end
 
 # 6. Closing
 
