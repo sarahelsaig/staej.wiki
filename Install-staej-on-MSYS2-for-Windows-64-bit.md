@@ -1,7 +1,6 @@
 ## Preparation
 
-You are expected to have a working user interface as provided by the Ubuntu installer in normal installation. I've tested these instructions on a fresh installation of _Ubuntu 18.04 "Bionic Beaver"_ from the official website. Note that it did now work on a Live boot. Note that it did not work for me on _Ubuntu 18.04 for Windows 10_ and probably wouldn't work on a _Ubuntu Server_ installation either for the same reason.
-You may need the Ubuntu Media package, though in my testing there was no need to install it explicitly.
+You need to have MSYS2 installed. This tutorial was tested on the [2019-05-24 build of 64-bit MSYS2](http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20190524.exe). It doesn't matter where MSYS2 is installed.
 
 ## Installation
 
@@ -9,7 +8,8 @@ You may need the Ubuntu Media package, though in my testing there was no need to
 # Include x64 binaries
 export PATH="$PATH:/mingw64/bin"
 
-# Fetch other repo depends
+# Fetch other repo depends (roughly 2.6GB)
+pacman -Syy
 pacman -S git mingw-w64-x86_64-gcc mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-pip mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3-gobject mingw-w64-x86_64-pygobject-devel mingw-w64-x86_64-gst-python mingw-w64-x86_64-gst-plugins-good mingw-w64-x86_64-gst-plugins-bad mingw-w64-x86_64-gst-plugins-ugly mingw-w64-x86_64-gst-plugins-base mingw-w64-x86_64-gst-libav mingw-w64-x86_64-python3-matplotlib mingw-w64-x86_64-python3-scipy
 
 # Fetch python depends from the PIP
