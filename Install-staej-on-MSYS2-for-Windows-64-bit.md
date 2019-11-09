@@ -12,6 +12,9 @@ export PATH="$PATH:/mingw64/bin"
 pacman -Syy
 pacman -S git mingw-w64-x86_64-gcc mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-pip mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3-gobject mingw-w64-x86_64-pygobject-devel mingw-w64-x86_64-gst-python mingw-w64-x86_64-gst-plugins-good mingw-w64-x86_64-gst-plugins-bad mingw-w64-x86_64-gst-plugins-ugly mingw-w64-x86_64-gst-plugins-base mingw-w64-x86_64-gst-libav mingw-w64-x86_64-python3-matplotlib mingw-w64-x86_64-python3-scipy
 
+# Other stuff if you intend to contribute
+pacman -S mingw-w64-x86_64-glade mingw-w64-x86_64-python3-ipython
+
 # Fetch python depends from the PIP
 pip3 install peewee
 
